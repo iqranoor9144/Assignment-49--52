@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup Form</title>
+</head>
+<body>
+
+    <form onsubmit="showData(event)">
+        Name:
+        <input type="text" id="name"><br><br>
+
+        Email:
+        <input type="email" id="email"><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <h3>Submitted Data</h3>
+    <p id="result"></p>
+
+    <p>
+        This mobile phone has amazing features.
+        <span id="more" style="display:none;">
+            It comes with 128GB storage, 8GB RAM, 5000mAh battery and a high-quality camera.
+        </span>
+    </p>
+<button onclick="readMore()">Read More</button>
+    <h2>Add Student</h2>
+
+    Name:
+    <input type="text" id="name">
+
+    Age:
+    <input type="text" id="age">
+
+    <button onclick="addStudent()">Add</button>
+
+    <br><br>
+
+    <table border="1" cellpadding="10" id="studentTable">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Delete</th>
+            <th>Edit</th>
+        </tr>
+    </table>
+
+    <div id="editForm" style="display:none;">
+        <h3>Edit Student</h3>
+
+        Name:
+        <input type="text" id="editName">
+
+        Age:
+        <input type="text" id="editAge">
+
+        <button onclick="updateStudent()">Update</button>
+    </div>
+    <script src="./app.js"></script>
+
+</body>
+</html>
